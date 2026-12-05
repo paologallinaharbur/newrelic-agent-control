@@ -20,7 +20,7 @@ konst = { workspace = true }
 
 [target.'cfg(windows)'.dependencies]
 windows-link = "0.2.1"
-windows-sys = { version = "0.61.2", features = ["Win32_System_Registry"] }
+windows-sys = { version = "0.101.0", features = ["Win32_System_Registry"] }
 
 [dev-dependencies]
 assert_matches = { workspace = true }
